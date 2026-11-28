@@ -1,0 +1,5 @@
+mouse = false
+
+theme = "catppuccin-frappe"
+
+editor = "nvim"
