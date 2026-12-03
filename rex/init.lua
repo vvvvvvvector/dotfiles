@@ -17,6 +17,8 @@ rex.bind("ctrl+a>shift+j", "pane_move", { direction = "down" })
 rex.bind("ctrl+a>shift+k", "pane_move", { direction = "up" })
 rex.bind("ctrl+a>shift+l", "pane_move", { direction = "right" })
 rex.bind("ctrl+a>c", "client.tab.new")                                       -- :47 bind-key f new-window
+rex.bind("ctrl+a>n", "client.tab.next")                                      -- tmux default: prefix n next-window
+rex.bind("ctrl+a>p", "client.tab.previous")                                  -- tmux default: prefix p previous-window
 rex.bind("ctrl+a>,", "client.tab.rename")                                    -- tmux default: prefix , rename-window
 rex.bind("ctrl+a>shift+4", "session.rename")                                 -- tmux default: prefix $ rename-session
 rex.bind("ctrl+a>b", "client.sidebar.toggle")                                -- show/hide the sidebar (like cmd+/)
@@ -46,6 +48,11 @@ rex.unbind("alt+shift+cmd+left")                                             -- 
 rex.unbind("alt+shift+cmd+right")                                            -- move pane right
 rex.unbind("alt+shift+cmd+up")                                               -- move pane up
 rex.unbind("alt+shift+cmd+down")                                             -- move pane down
+-- next/previous tab (use ctrl+a n/p instead)
+rex.unbind("ctrl+tab")                                                       -- next tab
+rex.unbind("shift+cmd+]")                                                    -- next tab
+rex.unbind("ctrl+shift+tab")                                                 -- previous tab
+rex.unbind("shift+cmd+[")                                                    -- previous tab
 
 -- Herdr: cmd+u opens scroll mode (Rex copy mode: j/k, ctrl+u/ctrl+d)
 rex.bind("cmd+u", "pane.copy_mode.enter")
