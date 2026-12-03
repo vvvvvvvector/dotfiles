@@ -10,6 +10,12 @@ rex.bind("ctrl+a>h", "pane.focus", { direction = "left" })                   -- 
 rex.bind("ctrl+a>j", "pane.focus", { direction = "down" })                   -- :40 bind j select-pane -D
 rex.bind("ctrl+a>k", "pane.focus", { direction = "up" })                     -- :41 bind k select-pane -U
 rex.bind("ctrl+a>l", "pane.focus", { direction = "right" })                  -- :42 bind l select-pane -R
+-- Move pane in any layout, re-splitting when needed (pane-move/init.lua)
+require("pane-move")
+rex.bind("ctrl+a>shift+h", "pane_move", { direction = "left" })
+rex.bind("ctrl+a>shift+j", "pane_move", { direction = "down" })
+rex.bind("ctrl+a>shift+k", "pane_move", { direction = "up" })
+rex.bind("ctrl+a>shift+l", "pane_move", { direction = "right" })
 rex.bind("ctrl+a>c", "client.tab.new")                                       -- :47 bind-key f new-window
 rex.bind("ctrl+a>,", "client.tab.rename")                                    -- tmux default: prefix , rename-window
 rex.bind("ctrl+a>shift+4", "session.rename")                                 -- tmux default: prefix $ rename-session
@@ -35,6 +41,11 @@ rex.unbind("shift+cmd+enter")                                                -- 
 rex.unbind("cmd+w")                                                          -- close pane
 -- close tab (use ctrl+a & instead)
 rex.unbind("alt+cmd+w")                                                      -- close tab
+-- move pane (use ctrl+a H/J/K/L instead)
+rex.unbind("alt+shift+cmd+left")                                             -- move pane left
+rex.unbind("alt+shift+cmd+right")                                            -- move pane right
+rex.unbind("alt+shift+cmd+up")                                               -- move pane up
+rex.unbind("alt+shift+cmd+down")                                             -- move pane down
 
 -- Herdr: cmd+u opens scroll mode (Rex copy mode: j/k, ctrl+u/ctrl+d)
 rex.bind("cmd+u", "pane.copy_mode.enter")
