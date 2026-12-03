@@ -43,7 +43,7 @@ persistent-workspaces = ['ARCM', 'GHOSTTY', 'ARCD', 'CHROME', 'FINDER', 'EMPTY',
 
     alt-1 = 'workspace ARCM'
 
-    # alt-2 = 'workspace GHOSTTY'
+    alt-g = 'workspace GHOSTTY'
     alt-2 = 'workspace REX'
     # alt-backtick = 'workspace GHOSTTY'
 
@@ -83,9 +83,9 @@ persistent-workspaces = ['ARCM', 'GHOSTTY', 'ARCD', 'CHROME', 'FINDER', 'EMPTY',
     if.app-id = 'net.imput.helium'
     run = 'move-node-to-workspace ARCM' 
 
-# [[on-window-detected]]
-#    if.app-id = 'com.mitchellh.ghostty'
-#    run = ['layout floating', 'move-node-to-workspace GHOSTTY'] 
+[[on-window-detected]]
+   if.app-id = 'com.mitchellh.ghostty'
+   run = ['layout floating', 'move-node-to-workspace GHOSTTY'] 
 
 [[on-window-detected]]
     if.app-id = 'com.apple.finder'
