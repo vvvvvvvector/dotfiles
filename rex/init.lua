@@ -11,6 +11,8 @@ rex.bind("ctrl+a>j", "pane.focus", { direction = "down" })                   -- 
 rex.bind("ctrl+a>k", "pane.focus", { direction = "up" })                     -- :41 bind k select-pane -U
 rex.bind("ctrl+a>l", "pane.focus", { direction = "right" })                  -- :42 bind l select-pane -R
 rex.bind("ctrl+a>c", "client.tab.new")                                       -- :47 bind-key f new-window
+rex.bind("ctrl+a>,", "client.tab.rename")                                    -- tmux default: prefix , rename-window
+rex.bind("ctrl+a>shift+4", "session.rename")                                 -- tmux default: prefix $ rename-session
 
 -- Rex defaults removed
 -- splits (use ctrl+a \ and ctrl+a - instead)
