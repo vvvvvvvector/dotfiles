@@ -71,6 +71,10 @@ rex.bind("cmd+u", "pane.copy_mode.enter")
 require("copy-mode")
 rex.bind("ctrl+a>[", "copy_mode")
 
+-- Lazygit in a zoomed split, in the pane's directory (lazygit/init.lua)
+require("lazygit")
+rex.bind("ctrl+a>g", "lazygit")                                              -- :53 bind g display-popup … lazygit
+
 -- Ghostty (~/.config/ghostty/config)
 rex.bind("shift+enter", "pane.send_key", { key = "alt+enter" })              -- :34 shift+enter=text:\x1b\r
 rex.bind("ctrl+`", "pane.send_key", { key = "f12" })                         -- :33 ctrl+`=csi:24~
