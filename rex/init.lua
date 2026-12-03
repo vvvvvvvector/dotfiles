@@ -31,6 +31,8 @@ rex.bind("ctrl+a>shift+0", "session.next")                                   -- 
 rex.bind("ctrl+a>b", "client.sidebar.toggle")                                -- show/hide the sidebar (like cmd+/)
 rex.bind("ctrl+a>z", "pane.zoom")                                            -- tmux default: prefix z zoom pane
 rex.bind("ctrl+a>x", "pane.close")                                           -- tmux default: prefix x kill-pane
+rex.bind("ctrl+a>o", "pane.close_others")                                    -- tmux: kill-pane -a (close all other panes)
+rex.bind("ctrl+a>shift+1", "pane.move_to_new_tab")                           -- tmux default: prefix ! break-pane
 rex.bind("ctrl+a>shift+7", "client.tab.close")                               -- tmux default: prefix & kill-window
 
 -- Rex defaults removed
@@ -74,7 +76,6 @@ rex.bind("ctrl+a>[", "copy_mode")
 -- Lazygit in a zoomed split, in the pane's directory (lazygit/init.lua)
 require("lazygit")
 rex.bind("ctrl+a>g", "lazygit")                                              -- :53 bind g display-popup … lazygit
-
 -- Ghostty (~/.config/ghostty/config)
 rex.bind("shift+enter", "pane.send_key", { key = "alt+enter" })              -- :34 shift+enter=text:\x1b\r
 rex.bind("ctrl+`", "pane.send_key", { key = "f12" })                         -- :33 ctrl+`=csi:24~
