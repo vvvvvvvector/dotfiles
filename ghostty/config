@@ -18,7 +18,8 @@ window-padding-color = background
 window-title-font-family = "JetBrainsMono Nerd Font Mono"
 # window-height = 33 
 # window-width = 83
-window-save-state = always
+# window-save-state = always
+window-save-state = never
 
 shell-integration = zsh
 
@@ -33,5 +34,5 @@ mouse-hide-while-typing = true
 keybind = ctrl+`=csi:24~
 keybind = shift+enter=text:\x1b\r
 
-fullscreen = non-native
-# fullscreen = false
+# fullscreen = non-native
+fullscreen = false
