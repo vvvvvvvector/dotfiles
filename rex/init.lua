@@ -19,6 +19,9 @@ rex.bind("ctrl+a>shift+l", "pane_move", { direction = "right" })
 rex.bind("ctrl+a>c", "client.tab.new")                                       -- :47 bind-key f new-window
 rex.bind("ctrl+a>n", "client.tab.next")                                      -- tmux default: prefix n next-window
 rex.bind("ctrl+a>p", "client.tab.previous")                                  -- tmux default: prefix p previous-window
+for i = 1, 9 do                                                              -- tmux default: prefix 1-9 select-window
+  rex.bind("ctrl+a>" .. i, "client.tab.goto", { index = i })
+end
 rex.bind("ctrl+a>,", "client.tab.rename")                                    -- tmux default: prefix , rename-window
 rex.bind("ctrl+a>shift+4", "session.rename")                                 -- tmux default: prefix $ rename-session
 rex.bind("ctrl+a>b", "client.sidebar.toggle")                                -- show/hide the sidebar (like cmd+/)
