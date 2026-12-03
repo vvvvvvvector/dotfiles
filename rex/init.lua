@@ -12,6 +12,16 @@ rex.bind("ctrl+a>k", "pane.focus", { direction = "up" })                     -- 
 rex.bind("ctrl+a>l", "pane.focus", { direction = "right" })                  -- :42 bind l select-pane -R
 rex.bind("ctrl+a>c", "client.tab.new")                                       -- :47 bind-key f new-window
 
+-- Rex defaults removed
+-- splits (use ctrl+a \ and ctrl+a - instead)
+rex.unbind("cmd+d")                                                          -- split right
+rex.unbind("shift+cmd+d")                                                    -- split down
+rex.unbind("shift+cmd+right")                                                -- split right
+rex.unbind("shift+cmd+down")                                                 -- split down
+rex.unbind("shift+cmd+left")                                                 -- split left
+rex.unbind("shift+cmd+up")                                                   -- split up
+rex.unbind("cmd+enter")                                                      -- split along the longer side
+
 -- Herdr: cmd+u opens scroll mode (Rex copy mode: j/k, ctrl+u/ctrl+d)
 rex.bind("cmd+u", "pane.copy_mode.enter")
 
