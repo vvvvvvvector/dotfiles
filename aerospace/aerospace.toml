@@ -10,7 +10,7 @@ accordion-padding = 0
 default-root-container-layout = 'tiles'
 default-root-container-orientation = 'auto'
 on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
-persistent-workspaces = ['ARCM', 'GHOSTTY', 'ARCD', 'CHROME', 'FINDER', 'EMPTY', 'DOCKER', 'HERDR']
+persistent-workspaces = ['ARCM', 'GHOSTTY', 'ARCD', 'CHROME', 'FINDER', 'EMPTY', 'DOCKER', 'HERDR', 'REX']
 
 [key-mapping]
     preset = 'qwerty'
@@ -43,7 +43,8 @@ persistent-workspaces = ['ARCM', 'GHOSTTY', 'ARCD', 'CHROME', 'FINDER', 'EMPTY',
 
     alt-1 = 'workspace ARCM'
 
-    alt-2 = 'workspace GHOSTTY'
+    # alt-2 = 'workspace GHOSTTY'
+    alt-2 = 'workspace REX'
     # alt-backtick = 'workspace GHOSTTY'
 
     alt-3 = 'workspace ARCD'
@@ -53,17 +54,20 @@ persistent-workspaces = ['ARCM', 'GHOSTTY', 'ARCD', 'CHROME', 'FINDER', 'EMPTY',
     alt-o = 'workspace OBSIDIAN'
     alt-e = 'workspace EMPTY' 
     alt-d = 'workspace DOCKER' 
-    alt-q = 'workspace HERDR' 
+    # alt-q = 'workspace HERDR' 
+    # alt-r = 'workspace REX' 
 
     alt-ctrl-h = 'workspace prev' 
     alt-ctrl-l = 'workspace next' 
 
     alt-shift-1 = ['move-node-to-workspace ARCM', 'workspace ARCM', 'layout tiling'] 
-    alt-shift-2 = ['move-node-to-workspace GHOSTTY', 'workspace GHOSTTY', 'layout floating'] 
+    # alt-shift-2 = ['move-node-to-workspace GHOSTTY', 'workspace GHOSTTY', 'layout floating'] 
+    alt-shift-2 = ['move-node-to-workspace REX', 'workspace REX'] 
     alt-shift-3 = ['move-node-to-workspace ARCD', 'workspace ARCD', 'layout tiling'] 
     alt-shift-4 = ['move-node-to-workspace CHROME', 'workspace CHROME', 'layout tiling'] 
     alt-shift-e = ['move-node-to-workspace EMPTY', 'workspace EMPTY']
-    alt-shift-q = ['move-node-to-workspace HERDR', 'workspace HERDR']
+    # alt-shift-q = ['move-node-to-workspace HERDR', 'workspace HERDR']
+    # alt-shift-r = ['move-node-to-workspace REX', 'workspace REX']
 
     alt-sectionSign = 'workspace-back-and-forth'
     alt-shift-m = 'move-workspace-to-monitor --wrap-around next'
@@ -79,9 +83,9 @@ persistent-workspaces = ['ARCM', 'GHOSTTY', 'ARCD', 'CHROME', 'FINDER', 'EMPTY',
     if.app-id = 'net.imput.helium'
     run = 'move-node-to-workspace ARCM' 
 
-[[on-window-detected]]
-    if.app-id = 'com.mitchellh.ghostty'
-    run = ['layout floating', 'move-node-to-workspace GHOSTTY'] 
+# [[on-window-detected]]
+#    if.app-id = 'com.mitchellh.ghostty'
+#    run = ['layout floating', 'move-node-to-workspace GHOSTTY'] 
 
 [[on-window-detected]]
     if.app-id = 'com.apple.finder'
@@ -102,6 +106,10 @@ persistent-workspaces = ['ARCM', 'GHOSTTY', 'ARCD', 'CHROME', 'FINDER', 'EMPTY',
 [[on-window-detected]]
     if.app-name-regex-substring = 'herdr'
     run = 'move-node-to-workspace HERDR' 
+
+[[on-window-detected]]
+    if.app-id = 'com.superlogical.rex'
+    run = 'move-node-to-workspace REX' 
 
 [[on-window-detected]]
     check-further-callbacks = true
