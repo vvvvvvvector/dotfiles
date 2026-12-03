@@ -24,6 +24,10 @@ for i = 1, 9 do                                                              -- 
 end
 rex.bind("ctrl+a>,", "client.tab.rename")                                    -- tmux default: prefix , rename-window
 rex.bind("ctrl+a>shift+4", "session.rename")                                 -- tmux default: prefix $ rename-session
+rex.bind("ctrl+a>s", "session.switch")                                       -- tmux default: prefix s choose-session
+rex.bind("ctrl+a>shift+c", "session.new")                                    -- new session (tmux has no default key)
+rex.bind("ctrl+a>shift+9", "session.previous")                               -- tmux default: prefix ( previous session
+rex.bind("ctrl+a>shift+0", "session.next")                                   -- tmux default: prefix ) next session
 rex.bind("ctrl+a>b", "client.sidebar.toggle")                                -- show/hide the sidebar (like cmd+/)
 rex.bind("ctrl+a>z", "pane.zoom")                                            -- tmux default: prefix z zoom pane
 rex.bind("ctrl+a>x", "pane.close")                                           -- tmux default: prefix x kill-pane
@@ -56,6 +60,9 @@ rex.unbind("ctrl+tab")                                                       -- 
 rex.unbind("shift+cmd+]")                                                    -- next tab
 rex.unbind("ctrl+shift+tab")                                                 -- previous tab
 rex.unbind("shift+cmd+[")                                                    -- previous tab
+-- new session (use ctrl+a C instead)
+rex.unbind("cmd+n")                                                          -- new session
+rex.unbind("alt+cmd+n")                                                      -- new session on host
 
 -- Herdr: cmd+u opens scroll mode (Rex copy mode: j/k, ctrl+u/ctrl+d)
 rex.bind("cmd+u", "pane.copy_mode.enter")
