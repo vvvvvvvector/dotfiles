@@ -14,6 +14,7 @@ rex.bind("ctrl+a>c", "client.tab.new")                                       -- 
 rex.bind("ctrl+a>,", "client.tab.rename")                                    -- tmux default: prefix , rename-window
 rex.bind("ctrl+a>shift+4", "session.rename")                                 -- tmux default: prefix $ rename-session
 rex.bind("ctrl+a>b", "client.sidebar.toggle")                                -- show/hide the sidebar (like cmd+/)
+rex.bind("ctrl+a>z", "pane.zoom")                                            -- tmux default: prefix z zoom pane
 
 -- Rex defaults removed
 -- splits (use ctrl+a \ and ctrl+a - instead)
@@ -26,6 +27,8 @@ rex.unbind("shift+cmd+up")                                                   -- 
 rex.unbind("cmd+enter")                                                      -- split along the longer side
 -- sidebar (use ctrl+a b instead)
 rex.unbind("cmd+/")                                                          -- toggle sidebar
+-- zoom (use ctrl+a z instead)
+rex.unbind("shift+cmd+enter")                                                -- zoom pane
 
 -- Herdr: cmd+u opens scroll mode (Rex copy mode: j/k, ctrl+u/ctrl+d)
 rex.bind("cmd+u", "pane.copy_mode.enter")
