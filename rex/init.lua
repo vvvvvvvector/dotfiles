@@ -23,6 +23,8 @@ for i = 1, 9 do                                                              -- 
   rex.bind("ctrl+a>" .. i, "client.tab.goto", { index = i })
 end
 rex.bind("ctrl+a>,", "client.tab.rename")                                    -- tmux default: prefix , rename-window
+rex.bind("ctrl+a>shift+,", "client.tab.move", { direction = "backward" })   -- move tab left
+rex.bind("ctrl+a>shift+.", "client.tab.move", { direction = "forward" })    -- move tab right
 rex.bind("ctrl+a>shift+4", "session.rename")                                 -- tmux default: prefix $ rename-session
 rex.bind("ctrl+a>s", "session.switch")                                       -- tmux default: prefix s choose-session
 rex.bind("ctrl+a>shift+c", "session.new")                                    -- new session (tmux has no default key)
@@ -65,6 +67,9 @@ rex.unbind("shift+cmd+[")                                                    -- 
 -- new session (use ctrl+a C instead)
 rex.unbind("cmd+n")                                                          -- new session
 rex.unbind("alt+cmd+n")                                                      -- new session on host
+-- move tab (use ctrl+a < and > instead)
+rex.unbind("ctrl+shift+up")                                                  -- move tab left
+rex.unbind("ctrl+shift+down")                                                -- move tab right
 
 -- Herdr: cmd+u opens scroll mode (Rex copy mode: j/k, ctrl+u/ctrl+d)
 rex.bind("cmd+u", "pane.copy_mode.enter")
