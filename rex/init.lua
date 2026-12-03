@@ -12,6 +12,9 @@ rex.bind("ctrl+a>k", "pane.focus", { direction = "up" })                     -- 
 rex.bind("ctrl+a>l", "pane.focus", { direction = "right" })                  -- :42 bind l select-pane -R
 rex.bind("ctrl+a>c", "client.tab.new")                                       -- :47 bind-key f new-window
 
+-- Herdr: cmd+u opens scroll mode (Rex copy mode: j/k, ctrl+u/ctrl+d)
+rex.bind("cmd+u", "pane.copy_mode.enter")
+
 -- Ghostty (~/.config/ghostty/config)
 rex.bind("shift+enter", "pane.send_key", { key = "alt+enter" })              -- :34 shift+enter=text:\x1b\r
 rex.bind("ctrl+`", "pane.send_key", { key = "f12" })                         -- :33 ctrl+`=csi:24~
