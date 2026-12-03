@@ -1,0 +1,17 @@
+-- tmux (~/.tmux.conf), prefix ctrl+a
+rex.bind("ctrl+a>ctrl+a", "pane.send_key", { key = "ctrl+a" })               -- :6  bind C-a send-prefix
+
+rex.bind("ctrl+a>r", "client.config.reload")                                 -- :31 bind-key r source-file
+rex.bind("ctrl+a>\\", "pane.split", { direction = "right" })                 -- :25 bind | split-window -h
+rex.bind("ctrl+a>-", "pane.split", { direction = "down" })                   -- :28 bind - split-window -v
+rex.bind("ctrl+a>tab", "pane.focus_next")                                    -- :35 bind Tab select-pane -t :.+
+rex.bind("ctrl+a>shift+tab", "pane.focus_previous")                          -- :36 bind BTab select-pane -t :.-
+rex.bind("ctrl+a>h", "pane.focus", { direction = "left" })                   -- :39 bind h select-pane -L
+rex.bind("ctrl+a>j", "pane.focus", { direction = "down" })                   -- :40 bind j select-pane -D
+rex.bind("ctrl+a>k", "pane.focus", { direction = "up" })                     -- :41 bind k select-pane -U
+rex.bind("ctrl+a>l", "pane.focus", { direction = "right" })                  -- :42 bind l select-pane -R
+rex.bind("ctrl+a>c", "client.tab.new")                                       -- :47 bind-key f new-window
+
+-- Ghostty (~/.config/ghostty/config)
+rex.bind("shift+enter", "pane.send_key", { key = "alt+enter" })              -- :34 shift+enter=text:\x1b\r
+rex.bind("ctrl+`", "pane.send_key", { key = "f12" })                         -- :33 ctrl+`=csi:24~
