@@ -15,6 +15,10 @@ rex.bind("ctrl+a>c", "client.tab.new")                                       -- 
 -- Herdr: cmd+u opens scroll mode (Rex copy mode: j/k, ctrl+u/ctrl+d)
 rex.bind("cmd+u", "pane.copy_mode.enter")
 
+-- Copy mode: pane history in Neovim with relative numbers (copy-mode/init.lua)
+require("copy-mode")
+rex.bind("ctrl+a>[", "copy_mode")
+
 -- Ghostty (~/.config/ghostty/config)
 rex.bind("shift+enter", "pane.send_key", { key = "alt+enter" })              -- :34 shift+enter=text:\x1b\r
 rex.bind("ctrl+`", "pane.send_key", { key = "f12" })                         -- :33 ctrl+`=csi:24~
