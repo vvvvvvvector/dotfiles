@@ -35,6 +35,8 @@ rex.bind("ctrl+a>shift+;", "client.palette.toggle")                          -- 
 rex.bind("ctrl+a>w", "pane.go_to")                                           -- tmux default: prefix w choose-tree
 rex.bind("shift+cmd+[", "client.navigate.back")                             -- back to the previous pane (was alt+cmd+[)
 rex.bind("shift+cmd+]", "client.navigate.forward")                          -- forward again (was alt+cmd+])
+rex.bind("cmd+j", "client.scroll.pages", { count = 0.5 })                -- scroll down half a page (was cmd+pagedown)
+rex.bind("cmd+k", "client.scroll.pages", { count = -0.5 })               -- scroll up half a page (was cmd+pageup); replaces session picker, use ctrl+a s
 rex.bind("ctrl+a>z", "pane.zoom")                                            -- tmux default: prefix z zoom pane
 rex.bind("ctrl+a>x", "pane.close")                                           -- tmux default: prefix x kill-pane
 rex.bind("ctrl+a>o", "pane.close_others")                                    -- tmux: kill-pane -a (close all other panes)
@@ -70,6 +72,9 @@ rex.unbind("ctrl+shift+tab")                                                 -- 
 -- navigate back/forward (moved to shift+cmd+[ and ])
 rex.unbind("alt+cmd+[")                                                      -- navigate back
 rex.unbind("alt+cmd+]")                                                      -- navigate forward
+-- page scroll (moved to cmd+j/k)
+rex.unbind("cmd+pageup")                                                     -- scroll up a page
+rex.unbind("cmd+pagedown")                                                   -- scroll down a page
 -- new session (use ctrl+a C instead)
 rex.unbind("cmd+n")                                                          -- new session
 rex.unbind("alt+cmd+n")                                                      -- new session on host
