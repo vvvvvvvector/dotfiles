@@ -32,6 +32,7 @@ rex.bind("ctrl+a>shift+9", "session.previous")                               -- 
 rex.bind("ctrl+a>shift+0", "session.next")                                   -- tmux default: prefix ) next session
 rex.bind("ctrl+a>b", "client.sidebar.toggle")                                -- show/hide the sidebar (like cmd+/)
 rex.bind("ctrl+a>shift+;", "client.palette.toggle")                          -- tmux default: prefix : command prompt
+rex.bind("ctrl+a>w", "pane.go_to")                                           -- tmux default: prefix w choose-tree
 rex.bind("ctrl+a>z", "pane.zoom")                                            -- tmux default: prefix z zoom pane
 rex.bind("ctrl+a>x", "pane.close")                                           -- tmux default: prefix x kill-pane
 rex.bind("ctrl+a>o", "pane.close_others")                                    -- tmux: kill-pane -a (close all other panes)
