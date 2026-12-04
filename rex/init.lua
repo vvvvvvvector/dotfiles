@@ -33,6 +33,8 @@ rex.bind("ctrl+a>shift+0", "session.next")                                   -- 
 rex.bind("ctrl+a>b", "client.sidebar.toggle")                                -- show/hide the sidebar (like cmd+/)
 rex.bind("ctrl+a>shift+;", "client.palette.toggle")                          -- tmux default: prefix : command prompt
 rex.bind("ctrl+a>w", "pane.go_to")                                           -- tmux default: prefix w choose-tree
+rex.bind("shift+cmd+[", "client.navigate.back")                             -- back to the previous pane (was alt+cmd+[)
+rex.bind("shift+cmd+]", "client.navigate.forward")                          -- forward again (was alt+cmd+])
 rex.bind("ctrl+a>z", "pane.zoom")                                            -- tmux default: prefix z zoom pane
 rex.bind("ctrl+a>x", "pane.close")                                           -- tmux default: prefix x kill-pane
 rex.bind("ctrl+a>o", "pane.close_others")                                    -- tmux: kill-pane -a (close all other panes)
@@ -64,9 +66,10 @@ rex.unbind("alt+shift+cmd+up")                                               -- 
 rex.unbind("alt+shift+cmd+down")                                             -- move pane down
 -- next/previous tab (use ctrl+a n/p instead)
 rex.unbind("ctrl+tab")                                                       -- next tab
-rex.unbind("shift+cmd+]")                                                    -- next tab
 rex.unbind("ctrl+shift+tab")                                                 -- previous tab
-rex.unbind("shift+cmd+[")                                                    -- previous tab
+-- navigate back/forward (moved to shift+cmd+[ and ])
+rex.unbind("alt+cmd+[")                                                      -- navigate back
+rex.unbind("alt+cmd+]")                                                      -- navigate forward
 -- new session (use ctrl+a C instead)
 rex.unbind("cmd+n")                                                          -- new session
 rex.unbind("alt+cmd+n")                                                      -- new session on host
