@@ -33,8 +33,8 @@ rex.bind("ctrl+a>shift+0", "session.next")                                   -- 
 rex.bind("ctrl+a>b", "client.sidebar.toggle")                                -- show/hide the sidebar (like cmd+/)
 rex.bind("ctrl+a>shift+;", "client.palette.toggle")                          -- tmux default: prefix : command prompt
 rex.bind("ctrl+a>w", "pane.go_to")                                           -- tmux default: prefix w choose-tree
-rex.bind("shift+cmd+[", "client.navigate.back")                             -- back to the previous pane (was alt+cmd+[)
-rex.bind("shift+cmd+]", "client.navigate.forward")                          -- forward again (was alt+cmd+])
+rex.bind("shift+cmd+j", "client.tab.next")                                  -- next tab
+rex.bind("shift+cmd+k", "client.tab.previous")                              -- previous tab
 rex.bind("cmd+j", "client.scroll.pages", { count = 0.5 })                -- scroll down half a page (was cmd+pagedown)
 rex.bind("cmd+k", "client.scroll.pages", { count = -0.5 })               -- scroll up half a page (was cmd+pageup); replaces session picker, use ctrl+a s
 rex.bind("ctrl+a>z", "pane.zoom")                                            -- tmux default: prefix z zoom pane
@@ -69,9 +69,6 @@ rex.unbind("alt+shift+cmd+down")                                             -- 
 -- next/previous tab (use ctrl+a n/p instead)
 rex.unbind("ctrl+tab")                                                       -- next tab
 rex.unbind("ctrl+shift+tab")                                                 -- previous tab
--- navigate back/forward (moved to shift+cmd+[ and ])
-rex.unbind("alt+cmd+[")                                                      -- navigate back
-rex.unbind("alt+cmd+]")                                                      -- navigate forward
 -- page scroll (moved to cmd+j/k)
 rex.unbind("cmd+pageup")                                                     -- scroll up a page
 rex.unbind("cmd+pagedown")                                                   -- scroll down a page
