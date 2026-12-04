@@ -37,6 +37,7 @@ rex.bind("ctrl+a>z", "pane.zoom")                                            -- 
 rex.bind("ctrl+a>x", "pane.close")                                           -- tmux default: prefix x kill-pane
 rex.bind("ctrl+a>o", "pane.close_others")                                    -- tmux: kill-pane -a (close all other panes)
 rex.bind("ctrl+a>shift+1", "pane.move_to_new_tab")                           -- tmux default: prefix ! break-pane
+rex.bind("ctrl+a>f", "pane.new_floating")                                    -- floating terminal over the layout
 rex.bind("ctrl+a>shift+7", "client.tab.close")                               -- tmux default: prefix & kill-window
 
 -- Rex defaults removed
