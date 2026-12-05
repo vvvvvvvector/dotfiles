@@ -38,6 +38,7 @@ rex.bind("shift+cmd+k", "client.tab.previous")                              -- p
 rex.bind("cmd+j", "client.scroll.pages", { count = 0.5 })                -- scroll down half a page (was cmd+pagedown)
 rex.bind("cmd+k", "client.scroll.pages", { count = -0.5 })               -- scroll up half a page (was cmd+pageup); replaces session picker, use ctrl+a s
 rex.bind("ctrl+a>z", "pane.zoom")                                            -- tmux default: prefix z zoom pane
+rex.bind("ctrl+a>shift+=", "pane.balance")                                   -- balance splits (tmux: prefix E select-layout -E)
 rex.bind("ctrl+a>x", "pane.close")                                           -- tmux default: prefix x kill-pane
 rex.bind("ctrl+a>o", "pane.close_others")                                    -- tmux: kill-pane -a (close all other panes)
 rex.bind("ctrl+a>shift+1", "pane.move_to_new_tab")                           -- tmux default: prefix ! break-pane
