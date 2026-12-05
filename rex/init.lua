@@ -69,6 +69,8 @@ rex.unbind("alt+shift+cmd+down")                                             -- 
 -- next/previous tab (use ctrl+a n/p instead)
 rex.unbind("ctrl+tab")                                                       -- next tab
 rex.unbind("ctrl+shift+tab")                                                 -- previous tab
+rex.unbind("shift+cmd+]")                                                    -- next tab
+rex.unbind("shift+cmd+[")                                                    -- previous tab
 -- page scroll (moved to cmd+j/k)
 rex.unbind("cmd+pageup")                                                     -- scroll up a page
 rex.unbind("cmd+pagedown")                                                   -- scroll down a page
