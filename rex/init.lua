@@ -39,6 +39,16 @@ rex.bind("cmd+j", "client.scroll.pages", { count = 0.5 })                -- scro
 rex.bind("cmd+k", "client.scroll.pages", { count = -0.5 })               -- scroll up half a page (was cmd+pageup); replaces session picker, use ctrl+a s
 rex.bind("ctrl+a>z", "pane.zoom")                                            -- tmux default: prefix z zoom pane
 rex.bind("ctrl+a>shift+=", "pane.balance")                                   -- balance splits (tmux: prefix E select-layout -E)
+
+-- Resize mode: ctrl+a e, then h/j/k/l (shift = big step), Esc/Enter to leave
+rex.mode("resize", { exclusive = true })                                     -- unbound keys do nothing, nothing leaks into the shell
+rex.bind("ctrl+a>e", "client.mode.enter", { name = "resize" })
+for key, dir in pairs{ h = "left", j = "down", k = "up", l = "right" } do
+  rex.bind("resize/" .. key, "pane.resize", { direction = dir })
+  rex.bind("resize/shift+" .. key, "pane.resize", { direction = dir, amount = 15 })
+end
+rex.bind("resize/enter", "client.mode.exit")
+
 rex.bind("ctrl+a>x", "pane.close")                                           -- tmux default: prefix x kill-pane
 rex.bind("ctrl+a>o", "pane.close_others")                                    -- tmux: kill-pane -a (close all other panes)
 rex.bind("ctrl+a>shift+1", "pane.move_to_new_tab")                           -- tmux default: prefix ! break-pane
