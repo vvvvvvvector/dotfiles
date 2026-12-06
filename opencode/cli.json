@@ -7,8 +7,8 @@
     "wrap": "word"
   },
   "session": {
-    "sidebar": "auto",
-    "scrollbar": false,
+    "sidebar": "hide",
+    "scrollbar": true,
     "thinking": "hide"
   },
   "animations": true,
@@ -30,7 +30,8 @@
     "copy": "select"
   },
   "keybinds": {
-    "leader": "ctrl+x"
+    "leader": "ctrl+x",
+    "app.exit": ["ctrl+c", "<leader>q"],
   },
   "leader": {
     "timeout": 1500
