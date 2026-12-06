@@ -1,0 +1,93 @@
+{
+  "diffOptions": {
+    "showDiffBackground": true,
+    "showLineNumbers": true,
+    "overflow": "scroll",
+    "lineBgIntensity": "subtle",
+    "expandUnchanged": false,
+    "hideWhitespace": false,
+    "tabSize": 2,
+    "diffStyle": "unified",
+    "lineDiffType": "word-alt",
+    "diffIndicators": "bars",
+    "fontFamily": "JetBrains Mono",
+    "defaultDiffType": "uncommitted"
+  },
+  "theme": {
+    "mode": "system",
+    "light": "plannotator-graphite",
+    "dark": "poimandres"
+  },
+  "displayName": "Wiktor Żdanowicz",
+  "autoUpdate": true,
+  "urlHost": "plannotator.localhost",
+  "favicon": "glass",
+  "conventionalComments": true,
+  "conventionalLabels": [
+    {
+      "label": "suggestion",
+      "display": "suggestion",
+      "blocking": false
+    },
+    {
+      "label": "nitpick",
+      "display": "nit",
+      "blocking": false
+    },
+    {
+      "label": "question",
+      "display": "question",
+      "blocking": false
+    },
+    {
+      "label": "issue",
+      "display": "issue",
+      "blocking": false
+    },
+    {
+      "label": "praise",
+      "display": "praise",
+      "blocking": false
+    },
+    {
+      "label": "thought",
+      "display": "thought",
+      "blocking": false
+    },
+    {
+      "label": "note",
+      "display": "note",
+      "blocking": false
+    },
+    {
+      "label": "todo",
+      "display": "todo",
+      "blocking": false
+    },
+    {
+      "label": "chore",
+      "display": "chore",
+      "blocking": true
+    },
+    {
+      "label": "feat",
+      "display": "feat",
+      "blocking": true
+    },
+    {
+      "label": "refactor",
+      "display": "refactor",
+      "blocking": true
+    },
+    {
+      "label": "build",
+      "display": "build",
+      "blocking": true
+    }
+  ],
+  "displayOptions": {
+    "showGrid": true,
+    "inputMethod": "drag"
+  },
+  "agentTerminalSide": "left"
+}
