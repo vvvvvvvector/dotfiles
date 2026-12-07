@@ -16,7 +16,7 @@ return {
       require("mason-lspconfig").setup({
         automatic_installation = false,
 
-        ensure_installed = { "vtsls", "tailwindcss", "prismals" },
+        ensure_installed = { "vtsls", "tailwindcss", "prismals", "jsonls" },
 
         handlers = {
           function(server_name)
