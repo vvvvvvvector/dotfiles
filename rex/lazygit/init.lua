@@ -31,3 +31,5 @@ rex.action{
     rex.client.queue("pane.zoom", {})
   end,
 }
+
+require("lazygit.keymaps")
