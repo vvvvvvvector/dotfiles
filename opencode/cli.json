@@ -9,11 +9,16 @@
   "session": {
     "sidebar": "hide",
     "scrollbar": true,
-    "thinking": "hide"
+    "thinking": "show",
+    "tps": true,
+    "permissions": "prompt",
+    "verbosity": "low",
+    "image_preview": false,
+    "new_location": "launch"
   },
   "animations": true,
   "tabs": {
-    "mode": "auto",
+    "mode": "off",
     "scope": "cwd",
     "layout": "horizontal",
     "indicators": "status"
@@ -23,7 +28,8 @@
   },
   "attention": {
     "notifications": true,
-    "sound": true
+    "sound": true,
+    "volume": 0.5
   },
   "terminal": {
     "title": true,
@@ -31,9 +37,12 @@
   },
   "keybinds": {
     "leader": "ctrl+x",
-    "app.exit": ["ctrl+c", "<leader>q"],
+    "app.exit": ["ctrl+c", "<leader>q"]
   },
   "leader": {
     "timeout": 1500
+  },
+  "debug": {
+    "devtools": false
   }
 }
