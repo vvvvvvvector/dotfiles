@@ -1,36 +1,58 @@
--- Rex default keymaps removed (replaced by bindings in keymaps.lua and modules)
--- splits (use ctrl+a \ and ctrl+a - instead)
-rex.unbind("cmd+d")                                                          -- split right
-rex.unbind("shift+cmd+d")                                                    -- split down
-rex.unbind("shift+cmd+right")                                                -- split right
-rex.unbind("shift+cmd+down")                                                 -- split down
-rex.unbind("shift+cmd+left")                                                 -- split left
-rex.unbind("shift+cmd+up")                                                   -- split up
-rex.unbind("cmd+enter")                                                      -- split along the longer side
--- sidebar (use ctrl+a b instead)
-rex.unbind("cmd+/")                                                          -- toggle sidebar
--- zoom (use ctrl+a z instead)
-rex.unbind("shift+cmd+enter")                                                -- zoom pane
--- close pane (use ctrl+a x instead)
-rex.unbind("cmd+w")                                                          -- close pane
--- close tab (use ctrl+a & instead)
-rex.unbind("alt+cmd+w")                                                      -- close tab
--- move pane (use ctrl+a H/J/K/L instead, see pane_move/keymaps.lua)
-rex.unbind("alt+shift+cmd+left")                                             -- move pane left
-rex.unbind("alt+shift+cmd+right")                                            -- move pane right
-rex.unbind("alt+shift+cmd+up")                                               -- move pane up
-rex.unbind("alt+shift+cmd+down")                                             -- move pane down
--- next/previous tab (use ctrl+a n/p instead)
-rex.unbind("ctrl+tab")                                                       -- next tab
-rex.unbind("ctrl+shift+tab")                                                 -- previous tab
-rex.unbind("shift+cmd+]")                                                    -- next tab
-rex.unbind("shift+cmd+[")                                                    -- previous tab
--- page scroll (moved to cmd+j/k)
-rex.unbind("cmd+pageup")                                                     -- scroll up a page
-rex.unbind("cmd+pagedown")                                                   -- scroll down a page
--- new session (use ctrl+a C instead)
-rex.unbind("cmd+n")                                                          -- new session
-rex.unbind("alt+cmd+n")                                                      -- new session on host
--- move tab (use ctrl+a < and > instead)
-rex.unbind("ctrl+shift+up")                                                  -- move tab left
-rex.unbind("ctrl+shift+down")                                                -- move tab right
+-- Rex defaults replaced by ctrl+a bindings.
+
+-- -----------------------------------------------------------------------------
+-- Panes
+-- -----------------------------------------------------------------------------
+
+-- Split: ctrl+a \ and ctrl+a -
+rex.unbind("cmd+d")
+rex.unbind("shift+cmd+d")
+rex.unbind("shift+cmd+right")
+rex.unbind("shift+cmd+down")
+rex.unbind("shift+cmd+left")
+rex.unbind("shift+cmd+up")
+rex.unbind("cmd+enter")
+
+-- Move: ctrl+a H/J/K/L
+rex.unbind("alt+shift+cmd+left")
+rex.unbind("alt+shift+cmd+right")
+rex.unbind("alt+shift+cmd+up")
+rex.unbind("alt+shift+cmd+down")
+
+-- Zoom: ctrl+a z
+rex.unbind("shift+cmd+enter")
+
+-- Close: ctrl+a x
+rex.unbind("cmd+w")
+
+-- -----------------------------------------------------------------------------
+-- Tabs
+-- -----------------------------------------------------------------------------
+
+-- Next/previous: ctrl+a n/p
+rex.unbind("ctrl+tab")
+rex.unbind("ctrl+shift+tab")
+rex.unbind("shift+cmd+]")
+rex.unbind("shift+cmd+[")
+
+-- Move: ctrl+a < and >
+rex.unbind("ctrl+shift+up")
+rex.unbind("ctrl+shift+down")
+
+-- Close: ctrl+a &
+rex.unbind("alt+cmd+w")
+
+-- -----------------------------------------------------------------------------
+-- App, sessions, scrollback
+-- -----------------------------------------------------------------------------
+
+-- Sidebar: ctrl+a b
+rex.unbind("cmd+/")
+
+-- New session: ctrl+a C
+rex.unbind("cmd+n")
+rex.unbind("alt+cmd+n")
+
+-- Page scroll: cmd+j/k (half pages)
+rex.unbind("cmd+pageup")
+rex.unbind("cmd+pagedown")

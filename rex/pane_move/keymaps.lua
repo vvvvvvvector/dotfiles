@@ -1,4 +1,5 @@
-rex.bind("ctrl+a>shift+h", "pane_move", { direction = "left" })
-rex.bind("ctrl+a>shift+j", "pane_move", { direction = "down" })
-rex.bind("ctrl+a>shift+k", "pane_move", { direction = "up" })
-rex.bind("ctrl+a>shift+l", "pane_move", { direction = "right" })
+local P = "ctrl+a>"
+
+for key, direction in pairs({ h = "left", j = "down", k = "up", l = "right" }) do
+	rex.bind(P .. "shift+" .. key, "pane_move", { direction = direction })
+end
