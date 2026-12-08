@@ -1,10 +1,12 @@
 {
   "$schema": "https://opencode.ai/v2/cli.json",
   "theme": {
-    "name": "system"
+    "name": "system",
+    "mode": "system"
   },
   "diffs": {
-    "wrap": "word"
+    "wrap": "word",
+    "view": "unified"
   },
   "session": {
     "sidebar": "hide",
@@ -13,8 +15,11 @@
     "tps": true,
     "permissions": "prompt",
     "verbosity": "low",
-    "image_preview": false,
-    "new_location": "launch"
+    "image_preview": true,
+    "new_location": "launch",
+    "submit_scroll": "bottom",
+    "markdown": "rendered",
+    "grouping": "auto"
   },
   "animations": true,
   "tabs": {
@@ -24,12 +29,12 @@
     "indicators": "status"
   },
   "scroll": {
-    "acceleration": false
+    "acceleration": true
   },
   "attention": {
     "notifications": true,
     "sound": true,
-    "volume": 0.5
+    "volume": 0.7
   },
   "terminal": {
     "title": true,
@@ -44,5 +49,9 @@
   },
   "debug": {
     "devtools": false
+  },
+  "prompt": {
+    "paste": "compact",
+    "image_preview": true
   }
 }
