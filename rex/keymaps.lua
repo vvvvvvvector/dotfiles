@@ -17,6 +17,7 @@ rex.bind(P .. "ctrl+a", "pane.send_key", { key = "ctrl+a" })
 rex.bind(P .. "shift+;", "client.palette.toggle")
 rex.bind(P .. "r", "client.config.reload")
 rex.bind(P .. "b", "client.sidebar.toggle")
+rex.bind(P .. ".", "client.sidebar.activity.toggle")
 
 rex.bind(P .. "shift+c", "session.new")
 rex.bind(P .. "shift+4", "session.rename")
