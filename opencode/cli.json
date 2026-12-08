@@ -42,7 +42,7 @@
   },
   "keybinds": {
     "leader": "ctrl+x",
-    "app.exit": ["ctrl+c", "<leader>q"]
+    "app.exit": ["<leader>q"]
   },
   "leader": {
     "timeout": 1500
