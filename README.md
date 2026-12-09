@@ -24,8 +24,3 @@ In order to bundle installed packages
 ```sh
 brew bundle dump
 ```
-## What is XDG configuration Path?
-
-```
-$XDG_CONFIG_HOME = $HOME/.config/[app]/config
-```
