@@ -42,7 +42,8 @@
   },
   "keybinds": {
     "leader": "ctrl+x",
-    "app.exit": ["<leader>q"]
+    "app.exit": ["<leader>q"],
+    "session.list": ["<leader>f"]
   },
   "leader": {
     "timeout": 1500
@@ -53,5 +54,6 @@
   "prompt": {
     "paste": "compact",
     "image_preview": true
-  }
+  },
+  "highlights": true
 }
