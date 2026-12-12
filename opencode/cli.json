@@ -63,6 +63,7 @@
     "agent.cycle": "none",
     "variant.cycle": "ctrl+t",
 
+    "session.toggle.scrollbar": "<leader>v",
     "session.sidebar.toggle": "<leader>b",
     "terminal.toggle": "<leader>t"
   },
