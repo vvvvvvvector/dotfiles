@@ -9,10 +9,12 @@ vim.api.nvim_set_hl(0, "TabLine", { fg = "#A1A1A1", bg = "#141415", })
 vim.api.nvim_set_hl(0, "TabLineFill", { bg = "#141415" })
 
 vim.api.nvim_set_hl(0, "HighlightYank", { fg = "white", bg = "#6366f1", bold = true })
+vim.api.nvim_set_hl(0, "HighlightPut", { fg = "white", bg = "#10b981", bold = true })
 
-vim.api.nvim_create_autocmd("TextYankPost", {
-  callback = function()
-    vim.hl.hl_op({ higroup = "HighlightYank", timeout = 450 })
+vim.api.nvim_create_autocmd({ "TextYankPost", "TextPutPost" }, {
+  callback = function(event)
+    local higroup = event.event == "TextPutPost" and "HighlightPut" or "HighlightYank"
+    vim.hl.hl_op({ higroup = higroup, timeout = 450 })
   end,
 })
 
