@@ -15,7 +15,7 @@ return {
     config = function()
       -- mason-lspconfig v2 enables every installed server automatically (automatic_enable = true)
       require("mason-lspconfig").setup({
-        ensure_installed = { "vtsls", "tailwindcss", "prismals", "jsonls" },
+        ensure_installed = { "vtsls", "tailwindcss", "prismals", "jsonls", "fish_lsp" },
       })
     end,
   },
