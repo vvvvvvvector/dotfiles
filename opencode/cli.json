@@ -55,5 +55,8 @@
     "paste": "compact",
     "image_preview": true
   },
+  "experimental": {
+    "session-find": true
+  },
   "highlights": true
 }
