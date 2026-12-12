@@ -6,6 +6,9 @@ return {
 
     lazy = false, -- main branch does not support lazy-loading
 
+    -- lazy.nvim runs this after nvim-treesitter is installed/updated (:Lazy update), not on every startup.
+    -- :TSUpdate rebuilds parsers (.so files) so they match the versions the new plugin code expects.
+    -- Run it manually if you see "Query error" / "invalid node type".
     build = ":TSUpdate",
 
     config = function()
@@ -40,6 +43,7 @@ return {
         group = vim.api.nvim_create_augroup("config_treesitter", { clear = true }),
         callback = function(event)
           local lang = vim.treesitter.language.get_lang(event.match)
+
           if not lang or not vim.treesitter.language.add(lang) then
             return -- no parser installed for this filetype
           end
