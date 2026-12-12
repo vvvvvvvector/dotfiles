@@ -3,7 +3,7 @@
 
 rex.mode("resize", { exclusive = true })
 
-rex.bind("ctrl+a>e", "client.mode.enter", { name = "resize" })
+rex.bind(require("leader").prefix .. "e", "client.mode.enter", { name = "resize" })
 
 for key, direction in pairs({ h = "left", j = "down", k = "up", l = "right" }) do
 	rex.bind("resize/" .. key, "pane.resize", { direction = direction })

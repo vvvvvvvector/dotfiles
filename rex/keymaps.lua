@@ -5,10 +5,11 @@
 -- Prefix
 -- -----------------------------------------------------------------------------
 
-local P = "ctrl+a>"
+local leader = require("leader")
+local P = leader.prefix
 
 -- Press the prefix twice to send a literal ctrl+a to the terminal.
-rex.bind(P .. "ctrl+a", "pane.send_key", { key = "ctrl+a" })
+rex.bind(P .. leader.key, "pane.send_key", { key = leader.key })
 
 -- -----------------------------------------------------------------------------
 -- App, sessions
