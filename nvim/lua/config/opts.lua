@@ -28,4 +28,7 @@ vim.opt.undofile = true
 
 vim.opt.termguicolors = true
 
+-- Default border for all floating windows (LSP hover, signature help, diagnostic float, ...)
+vim.opt.winborder = "rounded"
+
 vim.opt.guicursor = "n-v-c:block-blinkwait1-blinkon1-blinkoff1,i-ci-ve:ver25-blinkwait1-blinkon1-blinkoff1,r-cr-o:hor20-blinkwait1-blinkon1-blinkoff1"
