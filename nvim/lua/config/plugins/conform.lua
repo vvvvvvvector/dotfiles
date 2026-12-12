@@ -16,7 +16,8 @@ return {
         scss = t,
         json = t,
 
-        sh = { "shellharden" }
+        sh = { "shellharden" },
+        fish = { "fish_indent" },
       },
     })
 
