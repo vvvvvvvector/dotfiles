@@ -44,6 +44,7 @@
     "leader": "ctrl+x",
     "app.exit": ["<leader>q"],
     "session.list": ["<leader>f"]
+    "agent.cycle": "none",
   },
   "leader": {
     "timeout": 1500
