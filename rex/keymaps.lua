@@ -54,7 +54,7 @@ rex.bind(P .. "\\", "pane.split", { direction = "right" })
 rex.bind(P .. "-", "pane.split", { direction = "down" })
 rex.bind(P .. "f", "pane.new_floating")
 
-rex.bind(P .. "x", "pane.close")
+-- ctrl+a x: pane_close/ (closes the tab too on its last pane)
 rex.bind(P .. "o", "pane.close_others")
 rex.bind(P .. "shift+1", "pane.move_to_new_tab")
 
