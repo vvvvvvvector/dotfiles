@@ -26,13 +26,13 @@ return {
           around = 'a',
           inside = 'i',
 
-          -- Next/last variants
-          -- NOTE: These override built-in LSP selection mappings on Neovim>=0.12
-          -- Map LSP selection manually to use it (see `:h MiniAi.config`)
-          around_next = 'an',
-          inside_next = 'in',
-          around_last = 'al',
-          inside_last = 'il',
+          -- Next/last variants: disabled so the built-in Neovim mappings work:
+          --   an / in  -> grow / shrink selection by treesitter node (0.12)
+          --   al / il  -> whole buffer / current line without surrounding whitespace (0.13)
+          around_next = '',
+          inside_next = '',
+          around_last = '',
+          inside_last = '',
 
           -- Move cursor to corresponding edge of `a` textobject
           goto_left = 'g[',
