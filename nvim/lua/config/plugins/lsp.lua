@@ -15,6 +15,10 @@ return {
     },
 
     config = function()
+      -- Disable built-in LSP document colors (0.12+): nvim-highlight-colors already
+      -- renders LSP colors (e.g. tailwind classes), so keeping both draws every swatch twice.
+      vim.lsp.document_color.enable(false)
+
       vim.api.nvim_create_autocmd("LspAttach", {
         callback = function(event)
           local opts = { buffer = event.buf }
