@@ -2,58 +2,50 @@ return {
   {
     "nvim-treesitter/nvim-treesitter",
 
+    branch = "main",
+
+    lazy = false, -- main branch does not support lazy-loading
+
     build = ":TSUpdate",
 
     config = function()
-      ---@diagnostic disable-next-line
-      require("nvim-treesitter.configs").setup({
-        ensure_installed = {
-          "c",
-          "lua",
-          "vim",
-          "vimdoc",
-          "query",
-          "typescript",
-          "javascript",
-          "tsx",
-          "sql",
-          "prisma",
-          "json",
-          "jsonc",
-          "markdown",
-          "markdown_inline",
-          "html",
-        },
+      -- Installs asynchronously; no-op for parsers that are already installed.
+      -- Requires `tree-sitter-cli` (brew install tree-sitter-cli) and a C compiler.
+      require("nvim-treesitter").install({
+        "bash",
+        "c",
+        "css",
+        "dockerfile",
+        "git_config",
+        "gitignore",
+        "html",
+        "javascript",
+        "json",
+        "lua",
+        "markdown",
+        "markdown_inline",
+        "prisma",
+        "query",
+        "sql",
+        "superhtml",
+        "toml",
+        "tsx",
+        "typescript",
+        "vim",
+        "vimdoc",
+        "yaml",
+      })
 
-        ignore_install = {},
+      vim.api.nvim_create_autocmd("FileType", {
+        group = vim.api.nvim_create_augroup("config_treesitter", { clear = true }),
+        callback = function(event)
+          local lang = vim.treesitter.language.get_lang(event.match)
+          if not lang or not vim.treesitter.language.add(lang) then
+            return -- no parser installed for this filetype
+          end
 
-        sync_install = false,
-
-        auto_install = false,
-
-        highlight = {
-          enable = true,
-
-          disable = (function()
-            local notified = {}
-            local max_filesize = 100 * 1024 -- 100 KB
-            return function(lang, buf)
-              local ok, stats = pcall((vim.uv or vim.loop).fs_stat, vim.api.nvim_buf_get_name(buf))
-              if ok and stats and stats.size > max_filesize then
-                if not notified[buf] then
-                  notified[buf] = true
-                  vim.notify(
-                    "File larger than 100KB treesitter disabled for performance",
-                    vim.log.levels.WARN,
-                    { title = "Treesitter" }
-                  )
-                end
-                return true
-              end
-              return false
-            end
-          end)(),
-        },
+          pcall(vim.treesitter.start, event.buf, lang)
+        end,
       })
     end,
   },
