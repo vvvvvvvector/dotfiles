@@ -44,7 +44,6 @@
     "leader": "ctrl+x",
     "app.exit": ["<leader>q"],
     "command.palette.show": "ctrl+p",
-    "which-key.toggle": "<leader>k",
 
     "input.newline": "shift+return,ctrl+return,alt+return,ctrl+j",
     "prompt.queue": "<leader>return",
