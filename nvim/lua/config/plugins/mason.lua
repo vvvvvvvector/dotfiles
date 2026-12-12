@@ -13,16 +13,9 @@ return {
     dependencies = { "williamboman/mason.nvim" },
 
     config = function()
+      -- mason-lspconfig v2 enables every installed server automatically (automatic_enable = true)
       require("mason-lspconfig").setup({
-        automatic_installation = false,
-
         ensure_installed = { "vtsls", "tailwindcss", "prismals", "jsonls" },
-
-        handlers = {
-          function(server_name)
-            vim.lsp.enable(server_name)
-          end,
-        },
       })
     end,
   },
