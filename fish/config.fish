@@ -30,7 +30,6 @@ if status is-interactive
     # -----------------abbreviations-----------------
 
     # abbr expands in place on space/enter, so history keeps the real command
-    abbr -a tc clear
     abbr -a pn pnpm
     abbr -a lg lazygit
     abbr -a vim nvim
