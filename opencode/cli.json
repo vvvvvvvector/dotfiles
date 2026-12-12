@@ -43,8 +43,29 @@
   "keybinds": {
     "leader": "ctrl+x",
     "app.exit": ["<leader>q"],
-    "session.list": ["<leader>f"]
+    "command.palette.show": "ctrl+p",
+    "which-key.toggle": "<leader>k",
+
+    "input.newline": "shift+return,ctrl+return,alt+return,ctrl+j",
+    "prompt.queue": "<leader>return",
+    "session.queued_prompts": "<leader>z",
+    "prompt.editor": "<leader>e",
+
+    "session.new": "<leader>n",
+    "session.list": "<leader>f",
+    "open.menu": "ctrl+o",
+    "session.find": "<leader>/",
+    "session.rename": "ctrl+r",
+    "session.compact": "<leader>c",
+    "session.undo": "<leader>u",
+    "session.redo": "<leader>r",
+    "messages.copy": "<leader>y",
+
     "agent.cycle": "none",
+    "variant.cycle": "ctrl+t",
+
+    "session.sidebar.toggle": "<leader>b",
+    "terminal.toggle": "<leader>t"
   },
   "leader": {
     "timeout": 1500
