@@ -72,6 +72,10 @@
     "session.first": "ctrl+g,home,alt+home",
     "session.last": "ctrl+alt+g,end",
     "session.messages_last_user": "alt+end",
+    "session.message.previous": "<leader>k",
+    "session.message.next": "<leader>j",
+    "session.message.user.previous": "<leader>[",
+    "session.message.user.next": "<leader>]",
 
     "session.toggle.scrollbar": "<leader>v",
     "session.sidebar.toggle": "<leader>b",
