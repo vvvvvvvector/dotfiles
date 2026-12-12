@@ -66,6 +66,15 @@ if status is-interactive
 
     # -----------------zoxide-----------------
 
+    # zi hardcodes --border=sharp unless _ZO_FZF_OPTS is set, and setting it replaces
+    # FZF_DEFAULT_OPTS + zoxide's own flags, so: our fzf style + zoxide's defaults, rounded
+    set -gx _ZO_FZF_OPTS "$FZF_DEFAULT_OPTS
+      --exact --no-sort --cycle --keep-right --tabstop=1 --exit-0
+      --height=45% --info=inline --layout=reverse
+      --bind=ctrl-z:ignore,btab:up,tab:down
+      --preview='CLICOLOR_FORCE=1 ls -Cp {2..}'
+      --preview-window=down,30%,border-rounded"
+
     zoxide init fish | source
 
     # -----------------zoxide-----------------
