@@ -42,6 +42,8 @@ vim.keymap.set("n", "N", "Nzzzv")
 
 vim.keymap.set("n", "<leader>nh", "<cmd>nohl<cr>", { desc = "No highlight" })
 
+vim.keymap.set("n", "<leader>i", "<cmd>intro<cr>", { desc = "Show intro screen" })
+
 vim.keymap.set("n", "<C-p>", "<cmd>cprev<cr>zz")
 vim.keymap.set("n", "<C-n>", "<cmd>cnext<cr>zz")
 
