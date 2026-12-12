@@ -63,6 +63,16 @@
     "agent.cycle": "none",
     "variant.cycle": "ctrl+t",
 
+    "session.page.up": "pageup,ctrl+alt+b",
+    "session.page.down": "pagedown,ctrl+alt+f",
+    "session.half.page.up": "ctrl+alt+u",
+    "session.half.page.down": "ctrl+alt+d",
+    "session.line.up": "ctrl+alt+y",
+    "session.line.down": "ctrl+alt+e",
+    "session.first": "ctrl+g,home,alt+home",
+    "session.last": "ctrl+alt+g,end",
+    "session.messages_last_user": "alt+end",
+
     "session.toggle.scrollbar": "<leader>v",
     "session.sidebar.toggle": "<leader>b",
     "terminal.toggle": "<leader>t"
