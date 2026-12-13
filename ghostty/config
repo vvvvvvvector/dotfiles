@@ -21,7 +21,8 @@ window-title-font-family = "JetBrainsMono Nerd Font Mono"
 # window-save-state = always
 window-save-state = never
 
-shell-integration = zsh
+# shell-integration = zsh
+shell-integration = fish
 
 macos-titlebar-style = hidden
 # macos-titlebar-style = transparent
