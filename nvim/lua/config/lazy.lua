@@ -16,6 +16,18 @@ end
 
 vim.opt.rtp:prepend(lazypath)
 
+-- lazy.nvim's full-screen backdrop window doesn't set a border, so it inherits
+-- 'winborder' (see opts.lua) and draws a frame around the whole screen. Remove it.
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "lazy_backdrop",
+  callback = function(event)
+    local win = vim.fn.bufwinid(event.buf)
+    if win ~= -1 then
+      vim.api.nvim_win_set_config(win, { border = "none" })
+    end
+  end,
+})
+
 -- Setup lazy.nvim
 require("lazy").setup({
   spec = {
@@ -26,5 +38,9 @@ require("lazy").setup({
 
   checker = {
     enabled = false,
+  },
+
+  ui = {
+    border = "rounded",
   },
 })
