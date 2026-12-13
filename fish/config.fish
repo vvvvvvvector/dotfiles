@@ -27,6 +27,9 @@ set -gx FZF_ALT_C_COMMAND ''
 # -----------------fzf-----------------
 
 if status is-interactive
+    # no "Welcome to fish..." message on startup
+    set -g fish_greeting
+
     # -----------------aliases-----------------
 
     # aliases (not abbr) so short commands recalled from history still run
