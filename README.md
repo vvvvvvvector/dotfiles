@@ -28,5 +28,5 @@ brew bundle --file ~/Github/dotfiles/packages/bundle
 In order to bundle installed packages
 
 ```sh
-brew bundle dump --file ~/Github/dotfiles/packages/bundle --force
+brew bundle dump --file ~/Github/dotfiles/packages/bundle --no-dump-vscode --no-describe --force
 ```
