@@ -55,6 +55,16 @@ if status is-interactive
     bind -M insert f12 'commandline nvim; commandline -f execute'
     bind -M default f12 'commandline nvim; commandline -f execute'
 
+    # vv in normal mode edits the command line in $EDITOR, like zsh-vi-mode:
+    # the first v enters visual mode, the second v (in visual) opens the editor
+    # (replaces fish's default "v exits visual"; escape still exits visual)
+    bind -M visual -m default v end-selection edit_command_buffer
+
+    # aerospace eats alt-e / alt-v, so drop fish's default editor bindings on them
+    for mode in default insert visual
+        bind --preset -M $mode -e alt-e alt-v
+    end
+
     # -----------------vi-mode-----------------
 
     # -----------------fzf-----------------
