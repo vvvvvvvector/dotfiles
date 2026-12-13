@@ -36,6 +36,7 @@ fish_add_path -a -P ~/Github/dotfiles/scripts
 
 # -----------------bat-----------------
 
-set -gx BAT_THEME "Visual Studio Dark+"
+# built in; "Visual Studio Dark+" was removed in bat 0.27
+set -gx BAT_THEME Nord
 
 # -----------------bat-----------------
