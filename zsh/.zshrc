@@ -26,7 +26,6 @@ alias vim=nvim
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
-[ -f "/Users/vvvvvec1or/.ghcup/env" ] && source "/Users/vvvvvec1or/.ghcup/env" # ghcup-env
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
@@ -45,7 +44,8 @@ esac
 
 # -----------------fzf-----------------
 
-[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+# ctrl-r / ctrl-t widgets from the homebrew fzf
+source <(fzf --zsh)
 
 export FZF_DEFAULT_COMMAND='fd -H -E .git --type f'
 export FZF_DEFAULT_OPTS='--height ~100% --preview-window=down,70%'
