@@ -21,6 +21,12 @@ set -gx FZF_CTRL_T_OPTS "
   --preview 'bat --style numbers,changes --color=always --line-range :500 {}'
   --bind 'ctrl-/:change-preview-window(hidden|)'"
 
+# fzf 0.75+ ctrl-r columns: 1 = date, 2 = unix timestamp, 3.. = command; show date + command
+set -gx FZF_CTRL_R_OPTS '--with-nth=1,3..'
+# the date column uses fish's comment color (red by default); same grey as the prompt's git info.
+# also colors # comments typed on the command line
+set -g fish_color_comment 6c6c6c
+
 # empty disables the alt-c cd widget
 set -gx FZF_ALT_C_COMMAND ''
 
