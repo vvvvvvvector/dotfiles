@@ -25,6 +25,12 @@ In order to install packages pass in the bundle file location
 brew bundle --file ~/Github/dotfiles/packages/bundle
 ```
 
+Or skip the `PATH` step and call `brew` by its full path
+
+```sh
+/opt/homebrew/bin/brew bundle --file ~/Github/dotfiles/packages/bundle
+```
+
 ## Fish
 
 Copy the fish config into place
