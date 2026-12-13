@@ -25,7 +25,10 @@ rex.action({
 			focus = true,
 			layout = rex.layout.block({
 				flavor = "com.superlogical.terminal.shell",
-				options = { command = { "/bin/zsh", "-lic", "lazygit" }, cwd = cwd_of(ctx.block_id) },
+				-- non-interactive fish: conf.d/00-env.fish sets PATH, the interactive setup is skipped.
+				-- starts right away; Rex gives the pane its real size ~0.4s later, so lazygit
+				-- briefly draws at 24x80 and then resizes
+				options = { command = { "/opt/homebrew/bin/fish", "-c", "exec lazygit" }, cwd = cwd_of(ctx.block_id) },
 			}),
 		})
 		if err ~= nil then

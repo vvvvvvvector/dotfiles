@@ -34,7 +34,21 @@ rex.action({
 			focus = true,
 			layout = rex.layout.block({
 				flavor = "com.superlogical.terminal.shell",
-				options = { command = { "/bin/zsh", "-lic", NVIM_SCRIPT, "copy-mode", file, NVIM_CONFIG } },
+				-- fish sets up PATH (for nvim), then hands the POSIX script to sh:
+				-- sh -c NVIM_SCRIPT copy-mode file NVIM_CONFIG  ->  $0=copy-mode $1=file $2=config
+				-- starts right away; Rex gives the pane its real size ~0.4s later, so nvim
+				-- briefly draws at 24x80 and then resizes
+				options = {
+					command = {
+						"/opt/homebrew/bin/fish",
+						"-c",
+						"exec /bin/sh -c $argv",
+						NVIM_SCRIPT,
+						"copy-mode",
+						file,
+						NVIM_CONFIG,
+					},
+				},
 			}),
 		})
 		if err2 ~= nil then
