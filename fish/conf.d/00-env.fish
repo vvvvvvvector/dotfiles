@@ -1,13 +1,8 @@
 # PATH + env that zsh used to set up (.zprofile, .zshenv, .zshrc), so fish works
 # even when started directly (not from zsh). "00-" makes it load before the other
-# conf.d files and config.fish. fish_add_path skips dirs that don't exist or are
-# already on PATH, so this is safe to load from inside zsh too.
-
-# -----------------homebrew-----------------
-
-/opt/homebrew/bin/brew shellenv fish | source
-
-# -----------------homebrew-----------------
+# conf.d files and config.fish (homebrew is in 00-brew.fish, which loads first).
+# fish_add_path skips dirs that don't exist or are already on PATH, so this is
+# safe to load from inside zsh too.
 
 # -----------------cargo / bob (nvim) / uv-----------------
 
