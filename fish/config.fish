@@ -36,6 +36,7 @@ if status is-interactive
     alias pn pnpm
     alias lg lazygit
     alias vim nvim
+    alias c clear
 
     # -----------------aliases-----------------
 
