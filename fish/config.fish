@@ -27,14 +27,14 @@ set -gx FZF_ALT_C_COMMAND ''
 # -----------------fzf-----------------
 
 if status is-interactive
-    # -----------------abbreviations-----------------
+    # -----------------aliases-----------------
 
-    # abbr expands in place on space/enter, so history keeps the real command
-    abbr -a pn pnpm
-    abbr -a lg lazygit
-    abbr -a vim nvim
+    # aliases (not abbr) so short commands recalled from history still run
+    alias pn pnpm
+    alias lg lazygit
+    alias vim nvim
 
-    # -----------------abbreviations-----------------
+    # -----------------aliases-----------------
 
     # -----------------vi-mode-----------------
 
