@@ -13,7 +13,12 @@ local function toggle_telescope(harpoon_files)
   end
 
   require("telescope.pickers")
-      .new({}, {
+      .new(require("telescope.themes").get_dropdown({
+        layout_config = {
+          width = 0.80,
+          height = 0.55,
+        },
+      }), {
         prompt_title = "Harpoon",
         finder = require("telescope.finders").new_table({
           results = results,
@@ -86,7 +91,7 @@ return {
       end
     end, { desc = "Add file to Harpoon list" })
 
-    vim.keymap.set("n", "<leader>ht", function()
+    vim.keymap.set("n", "<leader>hF", function()
       toggle_telescope(harpoon:list())
     end, { desc = "Open Harpoon window in Telescope" })
 
