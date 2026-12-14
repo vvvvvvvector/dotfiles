@@ -1,20 +1,52 @@
 local function toggle_telescope(harpoon_files)
   local conf = require("telescope.config").values
+  local actions = require("telescope.actions")
+  local action_state = require("telescope.actions.state")
 
-  local file_paths = {}
+  local results = {}
 
-  for _, item in ipairs(harpoon_files.items) do
-    table.insert(file_paths, item.value)
+  for i = 1, harpoon_files:length() do
+    local item = harpoon_files.items[i]
+    if item then
+      table.insert(results, { index = i, value = item.value })
+    end
   end
 
   require("telescope.pickers")
       .new({}, {
         prompt_title = "Harpoon",
         finder = require("telescope.finders").new_table({
-          results = file_paths,
+          results = results,
+          entry_maker = function(entry)
+            return {
+              value = entry,
+              display = entry.value,
+              ordinal = entry.value,
+              -- strip the oil:// prefix so the previewer gets a real path
+              path = (entry.value:gsub("^oil://", "")),
+            }
+          end,
         }),
         previewer = conf.file_previewer({}),
         sorter = conf.generic_sorter({}),
+        attach_mappings = function(prompt_bufnr, map)
+          -- open entries through harpoon itself so oil:// buffers work
+          local function open(opts)
+            return function()
+              local selection = action_state.get_selected_entry()
+              actions.close(prompt_bufnr)
+              if selection then
+                harpoon_files:select(selection.value.index, opts)
+              end
+            end
+          end
+
+          actions.select_default:replace(open())
+          map({ "i", "n" }, "<C-v>", open({ vsplit = true }))
+          map({ "i", "n" }, "<C-x>", open({ split = true }))
+          map({ "i", "n" }, "<C-t>", open({ tabedit = true }))
+          return true
+        end,
       })
       :find()
 end
