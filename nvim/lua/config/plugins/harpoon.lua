@@ -41,7 +41,17 @@ return {
     end, { desc = "Harpoon menu toggle" })
 
     vim.keymap.set("n", "<leader>ha", function()
-      harpoon:list():add()
+      local list = harpoon:list()
+      local before = list:length()
+      list:add()
+      local name = vim.fn.expand("%:~:.")
+      if name == "" then name = "[No Name]" end
+
+      if list:length() > before then
+        vim.notify("Added to Harpoon (" .. list:length() .. "): " .. name, vim.log.levels.INFO, { title = "Harpoon" })
+      else
+        vim.notify("Already in Harpoon: " .. name, vim.log.levels.WARN, { title = "Harpoon" })
+      end
     end, { desc = "Add file to Harpoon list" })
 
     vim.keymap.set("n", "<leader>ht", function()
