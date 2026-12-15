@@ -40,9 +40,9 @@ return {
               ['<C-p>'] = require('telescope.actions.layout').toggle_preview
             },
           },
-          extensions = {
-            fzf = {},
-          },
+        },
+        extensions = {
+          fzf = {},
         },
       })
 
