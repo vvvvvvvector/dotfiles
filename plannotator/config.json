@@ -5,7 +5,7 @@
     "overflow": "scroll",
     "lineBgIntensity": "subtle",
     "expandUnchanged": false,
-    "hideWhitespace": false,
+    "hideWhitespace": true,
     "tabSize": 2,
     "diffStyle": "unified",
     "lineDiffType": "word-alt",
