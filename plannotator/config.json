@@ -22,6 +22,10 @@
   "autoUpdate": true,
   "urlHost": "plannotator.localhost",
   "favicon": "glass",
+  "reviewAnalysis": {
+    "semanticDiff": true,
+    "callFlow": true
+  },
   "conventionalComments": true,
   "conventionalLabels": [
     {
