@@ -22,6 +22,11 @@
   "autoUpdate": true,
   "urlHost": "plannotator.localhost",
   "favicon": "glass",
+  "displayOptions": {
+    "showGrid": true,
+    "inputMethod": "drag"
+  },
+  "agentTerminalSide": "left",
   "reviewAnalysis": {
     "semanticDiff": true,
     "callFlow": true
@@ -88,10 +93,5 @@
       "display": "build",
       "blocking": true
     }
-  ],
-  "displayOptions": {
-    "showGrid": true,
-    "inputMethod": "drag"
-  },
-  "agentTerminalSide": "left"
+  ]
 }
