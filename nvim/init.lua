@@ -13,6 +13,7 @@ vim.api.nvim_set_hl(0, "HighlightPut", { fg = "white", bg = "#10b981", bold = tr
 
 vim.api.nvim_set_hl(0, "Search", { fg = "#cdcdcd", bg = "#45456a" })
 vim.api.nvim_set_hl(0, "CurSearch", { fg = "#141415", bg = "#aeaed1", bold = true })
+vim.api.nvim_set_hl(0, "IncSearch", { link = "CurSearch" })
 
 vim.api.nvim_set_hl(0, "MCursor", { fg = "#141415", bg = "#e8b589", bold = true })
 vim.api.nvim_set_hl(0, "MCursorVisual", { fg = "#cdcdcd", bg = "#5a4636" })
