@@ -82,6 +82,14 @@ if status is-interactive
     # ctrl-r history, ctrl-t files (normal and vi insert mode)
     fzf --fish | source
 
+    # fzf 0.76 stopped merging history from other open sessions before ctrl-r
+    function fzf-history-merged
+        test -z "$fish_private_mode"; and builtin history merge
+        fzf-history-widget
+    end
+    bind -M insert ctrl-r fzf-history-merged
+    bind -M default ctrl-r fzf-history-merged
+
     # -----------------fzf-----------------
 
     # -----------------zoxide-----------------
