@@ -5,5 +5,6 @@
     { "action": "shell", "resource": "*", "effect": "ask" },
     { "action": "shell", "resource": "*prettier*", "effect": "deny" },
     { "action": "shell", "resource": "*git commit*", "effect": "deny" }
-  ]
+  ],
+  "plugins": ["-opencode.provider.claude-context-caps"]
 }
