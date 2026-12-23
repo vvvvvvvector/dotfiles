@@ -10,7 +10,7 @@ accordion-padding = 0
 default-root-container-layout = 'tiles'
 default-root-container-orientation = 'auto'
 on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
-persistent-workspaces = ['ARCM', 'GHOSTTY', 'ARCD', 'CHROME', 'FINDER', 'EMPTY', 'DOCKER', 'HERDR', 'REX']
+persistent-workspaces = ['ARCM', 'GHOSTTY', 'ARCD', 'CHROME', 'FINDER', 'EMPTY', 'DOCKER', 'REX']
 
 [key-mapping]
     preset = 'qwerty'
@@ -54,7 +54,6 @@ persistent-workspaces = ['ARCM', 'GHOSTTY', 'ARCD', 'CHROME', 'FINDER', 'EMPTY',
     alt-o = 'workspace OBSIDIAN'
     alt-e = 'workspace EMPTY' 
     alt-d = 'workspace DOCKER' 
-    # alt-q = 'workspace HERDR' 
     # alt-r = 'workspace REX' 
 
     alt-ctrl-h = 'workspace prev' 
@@ -66,7 +65,6 @@ persistent-workspaces = ['ARCM', 'GHOSTTY', 'ARCD', 'CHROME', 'FINDER', 'EMPTY',
     alt-shift-3 = ['move-node-to-workspace ARCD', 'workspace ARCD', 'layout tiling'] 
     alt-shift-4 = ['move-node-to-workspace CHROME', 'workspace CHROME', 'layout tiling'] 
     alt-shift-e = ['move-node-to-workspace EMPTY', 'workspace EMPTY']
-    # alt-shift-q = ['move-node-to-workspace HERDR', 'workspace HERDR']
     # alt-shift-r = ['move-node-to-workspace REX', 'workspace REX']
 
     alt-sectionSign = 'workspace-back-and-forth'
@@ -102,10 +100,6 @@ persistent-workspaces = ['ARCM', 'GHOSTTY', 'ARCD', 'CHROME', 'FINDER', 'EMPTY',
 [[on-window-detected]]
     if.app-id = 'md.obsidian'
     run = 'move-node-to-workspace OBSIDIAN' 
-
-[[on-window-detected]]
-    if.app-name-regex-substring = 'herdr'
-    run = 'move-node-to-workspace HERDR' 
 
 [[on-window-detected]]
     if.app-id = 'com.superlogical.rex'
