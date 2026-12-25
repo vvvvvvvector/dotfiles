@@ -65,6 +65,10 @@ if status is-interactive
     bind -M insert f12 'commandline nvim; commandline -f execute'
     bind -M default f12 'commandline nvim; commandline -f execute'
 
+    # ctrl+shift+` in rex sends f11 -> replace the command line with fvim and run it
+    bind -M insert f11 'commandline fvim; commandline -f execute'
+    bind -M default f11 'commandline fvim; commandline -f execute'
+
     # vv in normal mode edits the command line in $EDITOR, like zsh-vi-mode:
     # the first v enters visual mode, the second v (in visual) opens the editor
     # (replaces fish's default "v exits visual"; escape still exits visual)

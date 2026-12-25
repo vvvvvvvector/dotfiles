@@ -88,3 +88,5 @@ rex.bind("cmd+u", "pane.copy_mode.enter")
 -- Carried over from ~/.config/ghostty/config.
 rex.bind("shift+enter", "pane.send_key", { key = "alt+enter" })
 rex.bind("ctrl+`", "pane.send_key", { key = "f12" })
+-- ctrl+shift+` sends f11, which fish turns into `fvim` + enter (config.fish)
+rex.bind("ctrl+shift+`", "pane.send_key", { key = "f11" })
