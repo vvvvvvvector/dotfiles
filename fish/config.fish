@@ -21,8 +21,11 @@ set -gx FZF_CTRL_T_OPTS "
   --preview 'bat --style numbers,changes --color=always --line-range :500 {}'
   --bind 'ctrl-/:change-preview-window(hidden|)'"
 
-# fzf 0.75+ ctrl-r columns: 1 = date, 2 = unix timestamp, 3.. = command; show date + command
-set -gx FZF_CTRL_R_OPTS '--with-nth=1,3..'
+# fzf 0.77+ ctrl-r columns: 1 = fixed date/time (%F %T), 2 = FZF_CTRL_R_TIMEFORMAT, 3.. = command
+# show custom date/time (dd-mm-yyyy HH:MM:SS) + command
+# 19 chars + tab lands on col 20 with the default tabstop 4 -> single space before the command
+set -gx FZF_CTRL_R_TIMEFORMAT '%d-%m-%Y %H:%M:%S'
+set -gx FZF_CTRL_R_OPTS '--with-nth=2..'
 # the date column uses fish's comment color (red by default); same grey as the prompt's git info.
 # also colors # comments typed on the command line
 set -g fish_color_comment 6c6c6c
