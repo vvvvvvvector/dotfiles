@@ -1,5 +1,9 @@
 gui:
   language: en
+  showPanelJumps: true
 
 os:
   editPreset: 'nvim'
+
+update:
+  method: never
