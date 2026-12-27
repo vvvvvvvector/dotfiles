@@ -10,7 +10,7 @@
   },
   "session": {
     "sidebar": "hide",
-    "scrollbar": true,
+    "scrollbar": false,
     "thinking": "show",
     "tps": true,
     "permissions": "prompt",
@@ -29,7 +29,8 @@
     "indicators": "status"
   },
   "scroll": {
-    "acceleration": true
+    "acceleration": true,
+    "speed": 4
   },
   "attention": {
     "notifications": true,
@@ -60,7 +61,7 @@
     "session.redo": "<leader>r",
     "messages.copy": "<leader>y",
 
-    "agent.cycle": "none",
+    "agent.cycle": "shift+tab",
     "variant.cycle": "ctrl+t",
 
     "session.page.up": "pageup,ctrl+alt+b",
