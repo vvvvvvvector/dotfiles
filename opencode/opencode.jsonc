@@ -6,5 +6,13 @@
     { "action": "shell", "resource": "*prettier*", "effect": "deny" },
     { "action": "shell", "resource": "*git commit*", "effect": "deny" }
   ],
+  "agents": {
+    "accept edits": {
+      "description": "Build agent that auto-accepts file edits; shell still asks",
+      "mode": "primary",
+      "color": "#d97757",
+      "permissions": [{ "action": "edit", "resource": "*", "effect": "allow" }]
+    }
+  },
   "plugins": ["-opencode.provider.claude-context-caps", "@plannotator/opencode@latest"]
 }
