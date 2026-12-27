@@ -77,6 +77,10 @@ if status is-interactive
     # (replaces fish's default "v exits visual"; escape still exits visual)
     bind -M visual -m default v end-selection edit_command_buffer
 
+    # y in visual also copies to the system clipboard (pbcopy), not just fish's kill ring
+    # (fish's default only does that for "+y / "*y); kill ring kept so p still pastes it
+    bind -M visual -m default y fish_clipboard_copy fish_vi_yank_selection end-selection repaint-mode
+
     # aerospace eats alt-e / alt-v, so drop fish's default editor bindings on them
     for mode in default insert visual
         bind --preset -M $mode -e alt-e alt-v
