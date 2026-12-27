@@ -7,6 +7,7 @@
     { "action": "shell", "resource": "*git commit*", "effect": "deny" }
   ],
   "agents": {
+    "plan": { "color": "#48968c" },
     "accept edits": {
       "description": "Build agent that auto-accepts file edits; shell still asks",
       "mode": "primary",
