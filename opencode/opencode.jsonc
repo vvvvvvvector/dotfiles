@@ -17,7 +17,7 @@
     "accept edits": {
       "description": "Build agent that auto-accepts file edits; shell still asks",
       "mode": "primary",
-      "color": "#d97757",
+      "color": "#e06c75",
       "permissions": [{ "action": "edit", "resource": "*", "effect": "allow" }]
     }
   },
