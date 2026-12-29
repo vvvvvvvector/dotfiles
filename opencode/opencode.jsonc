@@ -21,5 +21,6 @@
       "permissions": [{ "action": "edit", "resource": "*", "effect": "allow" }]
     }
   },
+  "instructions": ["~/.config/opencode/plan-mode.md"],
   "plugins": ["-opencode.provider.claude-context-caps", "@plannotator/opencode@latest"]
 }
