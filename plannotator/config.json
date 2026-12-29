@@ -7,7 +7,7 @@
     "expandUnchanged": false,
     "hideWhitespace": true,
     "tabSize": 2,
-    "diffStyle": "unified",
+    "diffStyle": "split",
     "lineDiffType": "word-alt",
     "diffIndicators": "bars",
     "fontFamily": "JetBrains Mono",
@@ -24,7 +24,9 @@
   "favicon": "glass",
   "displayOptions": {
     "showGrid": true,
-    "inputMethod": "drag"
+    "inputMethod": "drag",
+    "planWidth": "default",
+    "taterMode": false
   },
   "agentTerminalSide": "left",
   "reviewAnalysis": {
@@ -93,5 +95,17 @@
       "display": "build",
       "blocking": true
     }
-  ]
+  ],
+  "agentSwitch": "accept edits",
+  "inboxTool": {
+    "opencode": true
+  },
+  "inboxNotifications": {
+    "dismissed": true
+  },
+  "prompts": {
+    "review": {
+      "denied": "\n\nThe feedback above comes from a human reviewer. Make the requested corrections in the code. Focus only on this feedback; do not perform a separate code review or introduce unrelated changes. If a comment is a question, answer it instead of changing code. If a request is unclear, conflicts with the codebase, or cannot be applied safely, explain the issue and ask for clarification before changing that item, and continue with the rest. Do not run tests or checks unless asked. When finished, briefly summarize what you changed and answer any questions."
+    }
+  }
 }
