@@ -6,8 +6,8 @@ return {
       options = {
         icons_enabled = true,
         theme = "auto",
-        component_separators = { left = "|", right = "" },
-        section_separators = { left = "", right = "" },
+        component_separators = { left = "", right = "" },
+        section_separators = { left = "\u{e0bc}", right = "\u{e0ba}" },
         disabled_filetypes = {
           statusline = {},
           winbar = {},
